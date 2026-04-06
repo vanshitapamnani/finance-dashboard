@@ -1,16 +1,96 @@
-# React + Vite
+A Finance Dashboard
+This is a simple Finance Dashboard project built using react.
+The main goal of this project is to understand how to manage data , build UI and implement basic features like filtering, sorting and role-based access.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+What this project does:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This app helps user
 
-## React Compiler
+- View their total balance, income and expenses
+- Add , edit , and delete transactions
+- Understand basic spending insights
+- Switch between Admin and Viewer roles
+- Toggle between dark and light theme
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+My Approach
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I tried to keep the project simple and focused on core concepts:
+
+- Used React state to manage data
+- Stored data in localStorage so it doesn't get lost on refresh
+- Built separate pages for Dashboard, Transactions, and Insights
+- Used basic CSS for styling instead of any library
+- Implemented role-based UI using conditional rendering
+
+---
+
+Features :
+
+1. Dashboard
+
+- Shows total balance (income - expense)
+- Displays income and expense summary
+- Shows a simple observation (saving or overspending)
+
+  2.Transactions
+
+- Add new transactions (Admin only)
+- Edit existing transactions
+- Delete transactions
+- Search by category
+- Filter by income/expense
+- Sort by date or amount
+
+3. Insights
+
+- Shows highest spending category
+- Monthly comparison of expenses
+- Basic financial observation
+
+4. Role System
+
+- Admin can perform CRUD operations
+- Whereas viewer can only view data
+
+5. Theme
+
+- Default dark theme
+- Light mode toggle
+
+6. Data Persistence
+
+- Data is saved in browser using localStorage
+
+---
+
+Tech Used
+
+- React (with Vite)
+- JavaScript
+- CSS
+- React Router DOM
+
+---
+
+How to Run the Project
+
+1. clone the repo : https://github.com/vanshitapamnani/finance-dashboard.git
+
+2. Open the project folder
+
+3. Install dependencies
+
+4. Start the project
+
+---
+
+Future Improvements
+
+- Add charts for better visualization
+- Add backend (API) instead of localStorage
+- Improve UI design
+- Add authentication
