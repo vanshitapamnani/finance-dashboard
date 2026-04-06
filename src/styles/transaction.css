@@ -1,0 +1,141 @@
+/* Page Container */
+.dashboard {
+  min-height: 100vh;
+  background: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 80px; /* space for bottom nav */
+
+  background: #12141e;
+}
+
+/* Navbar */
+.navbar {
+  /* width: 100%;
+  text-align: center;
+  padding: 20px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 24px;
+  background: #1a1d27;
+  border-bottom: 1px solid #2a2d3a;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Content Center */
+.content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card Wrapper */
+.transaction-card {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Form */
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  color: white;
+}
+
+/* Inputs */
+input,
+select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #111827;
+  color: white;
+}
+
+/* Button */
+button {
+  background: #0056d2;
+  color: white;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  text-align: center;
+}
+
+.table th {
+  background: #0056d2;
+  color: white;
+}
+
+.table tr {
+  background: #111827;
+  color: white;
+}
+
+.table tr:nth-child(even) {
+  background: #1f2937;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #1f2937;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 0;
+}
+
+.bottom-nav p {
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: white;
+}
+
+.bottom-nav p:hover {
+  background: #0056d2;
+}

@@ -1,0 +1,194 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: auto;
+}
+.dropdown {
+  padding: 6px;
+  border-radius: 8px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.heroCard {
+  background: linear-gradient(135deg, #0056d2, #3b82f6);
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.growth {
+  background: #10b981;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.incomeCard {
+  background: #10b981;
+  padding: 20px;
+  border-radius: 15px;
+  width: 150px;
+  text-align: center;
+}
+.expenseCard {
+  background: #f47174;
+  padding: 20px;
+  border-radius: 15px;
+  width: 150px;
+  text-align: center;
+}
+.chartCard {
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+}
+.bottomNav {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  background: #1f2937;
+}
+.bottomNav p {
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.bottomNav p:hover {
+  background: #0056d2;
+}
+/* ── Dark (default) ────────────────────────── */
+.container,
+.dashboard,
+.insight-container {
+  background: #0f1117;
+  color: #e8eaf0;
+}
+
+/* ── Light theme overrides ─────────────────── */
+.light.container,
+.light.dashboard,
+.light.insight-container {
+  background: #f0f2f5;
+  color: #1a1d27;
+}
+
+.light .navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #dde1ea;
+}
+
+.light .navbar h2 {
+  color: #1a1d27;
+}
+
+.light .heroCard {
+  background: #1a73e8;
+}
+
+.light .chartCard {
+  background: #ffffff;
+  border: 1px solid #dde1ea;
+  color: #7b8099;
+}
+
+.light .bottomNav,
+.light .bottom-nav,
+.light .bottom-navBar {
+  background: #ffffff;
+  border-top: 1px solid #dde1ea;
+}
+
+.light .bottomNav p,
+.light .bottom-nav p,
+.light .bottom-navBar p {
+  color: #555870;
+}
+
+.light .bottomNav p:hover,
+.light .bottom-nav p:hover,
+.light .bottom-navBar p:hover {
+  background-color: #7b8099;
+  color: #000000;
+}
+
+.light .box {
+  background: #ffffff;
+  border: 1px solid #dde1ea;
+  color: #1a1d27;
+}
+
+.light .box h3 {
+  color: #7b8099;
+}
+
+.light .controls input,
+.light .controls select,
+.light .form input,
+.light .form select,
+.light .form button,
+.light .dropdown {
+  background: #ffffff;
+  color: #1a1d27;
+  border: 1px solid #dde1ea;
+}
+
+.light .table th {
+  background: #1a73e8;
+  color: #ffffff;
+}
+
+.light .table tr {
+  background: #ffffff;
+  color: #1a1d27;
+}
+
+.light .table td {
+  color: #1a1d27;
+  background: #ffffff;
+  border-bottom: 1px solid #dde1ea;
+}
+
+.light .table tr:nth-child(even) {
+  background: #84a3d1;
+}
+
+.light .table tr:hover {
+  background: #e0e8f5;
+}
+
+.light .table td {
+  color: #1a1d27;
+  background: #ffffff;
+  border-bottom: 1px solid #dde1ea;
+}
+
+.light .table tr:nth-child(even) td {
+  background: #84a3d1;
+}
+
+.light .table tr:hover td {
+  background: #e0e8f5;
+}
